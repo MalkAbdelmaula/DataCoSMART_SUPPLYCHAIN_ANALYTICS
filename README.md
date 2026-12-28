@@ -245,7 +245,7 @@ SQL Server · Python (pandas, pyodbc, python-dotenv) · Power BI (DAX, star sche
 
 
 ### Shipping Variance & Trends (Logistics Manager)
-<img width="1247" height="702" alt="image" src="https://github.com/user-attachments/assets/ff468035-185b-4ffe-9e31-2b988674247a" />
+<img width="1252" height="700" alt="image" src="https://github.com/user-attachments/assets/9e0ac1ed-c605-429e-8ba1-1189e418a686" />
 
 
 <!-- Add a "Team" section here -->
