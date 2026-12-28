@@ -161,21 +161,27 @@ SQL Server · Python (pandas, pyodbc, python-dotenv) · Power BI (DAX, star sche
 ## 13. Dashboards
 
 ### Executive Performance Overview (CEO)
+<img width="1247" height="707" alt="image" src="https://github.com/user-attachments/assets/39769f50-d5d5-4ecb-871c-ab5c8ce57769" />
 
 
 ### Supply Chain Financial (CFO)
+<img width="1265" height="715" alt="image" src="https://github.com/user-attachments/assets/51586a80-d9ca-449c-b4fa-71ba047b0371" />
 
 
 ### Operational Performance Overview (COO)
 
+<img width="1258" height="712" alt="image" src="https://github.com/user-attachments/assets/c6984245-62ba-400e-b1d8-182d9ad6c4f7" />
 
 ### Shipping & Delivery Performance (COO)
+<img width="1253" height="715" alt="image" src="https://github.com/user-attachments/assets/f2128a7b-acfa-4b55-8601-86c691fd7995" />
 
 
 ### Delivery & Shipping Performance (Logistics Manager)
+<img width="1255" height="710" alt="image" src="https://github.com/user-attachments/assets/30319079-b426-4acf-a24f-e21ad1cbc84a" />
 
 
 ### Shipping Variance & Trends (Logistics Manager)
+<img width="1247" height="702" alt="image" src="https://github.com/user-attachments/assets/ff468035-185b-4ffe-9e31-2b988674247a" />
 
 
 <!-- Add a "Team" section here -->
